@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { validateBrands } from "./lib/validate-brands.js";
 
+const isListed = (b) => b.data.listed !== false;
 const byName = (a, b) => a.data.name.localeCompare(b.data.name, "en", { sensitivity: "base" });
 
 export default function (eleventyConfig) {
@@ -13,12 +14,14 @@ export default function (eleventyConfig) {
 
   // All brands, sorted by name. The build fails if any brand file is invalid,
   // so a bad edit can never reach the live site.
+  // Brands with `listed: false` are kept in the repo but left off the site.
   eleventyConfig.addCollection("brands", (api) => {
-    const brands = api.getFilteredByGlob("brands/*.md").sort(byName);
-    const errors = validateBrands(brands, new Set(fs.readdirSync("images/logos")));
+    const all = api.getFilteredByGlob("brands/*.md").sort(byName);
+    const errors = validateBrands(all, new Set(fs.readdirSync("images/logos")));
     if (errors.length) {
       throw new Error(`Brand data has ${errors.length} problem(s):\n  - ${errors.join("\n  - ")}`);
     }
+    const brands = all.filter(isListed);
     const unplaced = brands.filter((b) => b.data.state && !b.data.place).map((b) => b.page.inputPath);
     if (unplaced.length) {
       console.warn(`[awd] ${unplaced.length} brand(s) have a location that isn't on the map yet. Run "npm run geocode":\n  ${unplaced.join("\n  ")}`);
@@ -45,7 +48,7 @@ export default function (eleventyConfig) {
   // { code, name, slug, country, kind, brands: [...] }. US first, then Canada, A-Z.
   eleventyConfig.addCollection("regions", (api) => {
     const groups = new Map();
-    for (const b of api.getFilteredByGlob("brands/*.md").sort(byName)) {
+    for (const b of api.getFilteredByGlob("brands/*.md").filter(isListed).sort(byName)) {
       const r = b.data.region;
       if (!r) continue;
       const key = `${r.country}-${r.code}`;

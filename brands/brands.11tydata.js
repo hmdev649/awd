@@ -1,9 +1,10 @@
-// Every file in brands/ becomes a page at /brands/<file-name>/
+// Every file in brands/ becomes a page at /brands/<file-name>/,
+// unless it has `listed: false` (kept in the repo, left off the site).
 import { logoThumb } from "../lib/images.js";
 
 export default {
   layout: "brand.njk",
-  permalink: (data) => `/brands/${data.page.fileSlug}/`,
+  permalink: (data) => (data.listed === false ? false : `/brands/${data.page.fileSlug}/`),
   eleventyComputed: {
     // { src, src2x } for the resized logo, or null
     thumb: async (data) => (data.logo ? logoThumb(data.logo) : null),

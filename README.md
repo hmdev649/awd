@@ -53,6 +53,7 @@ logo: "otto_frei.png"       # file in images/logos/, exact upper/lower case
 photos:                     # optional gallery of up to 3 photos (watches, key people, key processes); files go in images/brands/<slug>/
   - { src: "images/brands/otto-frei/bench.jpg", alt: "The Oakland warehouse", caption: "The Oakland warehouse", credit: "Otto Frei" }
 status: "active"            # active, upcoming, inactive, defunct
+listed: false               # optional: keep the file but leave the brand off the site (e.g. until the brand confirms its details)
 verified: ""                # date the brand confirmed its details (intake form or email), YYYY-MM-DD
 made_in_america: ""         # designed, assembled, manufactured, components
 movements: []               # mechanical, quartz, mecha-quartz, solar, smart
