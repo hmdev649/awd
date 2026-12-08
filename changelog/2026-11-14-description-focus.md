@@ -2,7 +2,7 @@
 title: "What brand descriptions should focus on"
 date: 2026-11-14
 kind: decision
-status: pending
+status: replaced
 summary: "Should each listing's description lead with the brand's story, design and mission, with made-in detail kept short or moved elsewhere?"
 ---
 **Question.** What should a brand's short description on its listing be about?

@@ -2,7 +2,7 @@
 title: "Showing which brands and suppliers work together"
 date: 2026-11-14
 kind: decision
-status: pending
+status: replaced
 summary: "Should listings show links between companies, such as which suppliers make parts for which brands, and which brands have collaborated?"
 ---
 **Question.** Should the directory show how American watch companies connect: which suppliers serve which brands, and which brands have worked together?

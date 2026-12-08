@@ -2,7 +2,7 @@
 title: "Tagging brands by movement type"
 date: 2026-11-14
 kind: decision
-status: pending
+status: replaced
 summary: "Readers have asked to filter brands by mechanical or quartz watches. The site has a place for this, but no brand is tagged yet."
 ---
 **Question.** Should listings say which kinds of movements a brand uses, so the directory can be filtered by them?

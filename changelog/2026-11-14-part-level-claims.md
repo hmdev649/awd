@@ -2,7 +2,7 @@
 title: "Whether to publish brands' claims about individual parts"
 date: 2026-11-14
 kind: decision
-status: pending
+status: replaced
 summary: "Brand descriptions include what brands say about where their movements, cases and other parts are made. We're weighing whether repeating those claims, even credited to the brand, does more harm than good."
 ---
 **Question.** Should listings repeat what brands say about where individual parts are made, given that we can't check those claims?
