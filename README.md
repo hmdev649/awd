@@ -94,6 +94,27 @@ What they make here, and what they source elsewhere.
 
 A flagged link is a prompt to look, not a verdict: a redirect may be a rebrand, and a site that turns away automated visits is listed separately as "couldn't be checked". After looking a listing over, set its `checked` date; change `status` only once it's clear the business has stopped trading.
 
+## If the maintainer is away
+
+The directory is run by one volunteer. It is built so that nothing breaks when nobody is working on it.
+
+**What keeps running on its own**
+
+- **The site.** It is plain files on GitHub Pages, with no server or database to look after. It stays online and unchanged.
+- **The forms.** Suggestions and updates still arrive by email. They wait until someone reads them, so replies take longer than the two weeks the [listing policy](https://americanwatchmakingdirectory.org/listing-policy/) aims for.
+- **The weekly rebuild** that rotates "Brand of the week". GitHub turns off scheduled runs after 60 days without a commit; the site stays up, and the brand of the week stops changing until the next push.
+
+**What pauses**
+
+- The weekly link check, which runs on the maintainer's computer.
+- New listings, confirmations, closures and removals. Nothing on the site changes unless someone pushes to `main`.
+
+**For a stand-in with access to this repository**
+
+- Small fixes follow [Adding or editing a brand](#adding-or-editing-a-brand): edit the file in `brands/`, push, and the build checks it. A bad value fails the build and leaves the live site as it was.
+- Follow the rules in `CLAUDE.md`, the [listing policy](https://americanwatchmakingdirectory.org/listing-policy/) and `STYLE.md`, and record anything notable in `changelog/`. Hold back anything that needs a judgment call (additions, removals, closures, claims) until the maintainer is back.
+- The maintainer keeps a private list of the project's accounts (domain, email, forms, analytics, Instagram, the tracker) and how to reach each one. Ask the maintainer for it; it is not stored in this repository.
+
 ## Running locally
 
 ```bash
