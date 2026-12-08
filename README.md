@@ -45,6 +45,7 @@ country: "US"               # US or CA
 website: "https://www.ottofrei.com/"
 instagram: "https://www.instagram.com/ottofrei1930/"
 email: "info@ottofrei.com"
+contact_form:               # optional: the brand's contact page, for brands that prefer it to an email (use one or the other)
 contact_name:
 contact_title:
 founded: 1930               # a year, or leave blank

@@ -12,6 +12,7 @@ export function render({ collections }) {
     website: d.website || "",
     instagram: d.instagram || "",
     email: d.email || "",
+    contact_form: d.contact_form || "",
     founded: d.founded || null,
     revived: d.revived || null,
     products: d.products || [],

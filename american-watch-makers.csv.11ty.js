@@ -10,6 +10,7 @@ const columns = [
   ["Website", (d) => d.website],
   ["Instagram", (d) => d.instagram],
   ["Company Contact", (d) => d.email],
+  ["Contact Form", (d) => d.contact_form],
   ["Contact Name", (d) => d.contact_name],
   ["Contact Title", (d) => d.contact_title],
   ["Company Founded", (d) => d.founded],

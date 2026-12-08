@@ -5,7 +5,8 @@ state: "CA"
 country: "US"
 website: "https://www.noduswatches.com/"
 instagram: "https://www.instagram.com/noduswatches/"
-email: "info@noduswatches.com"
+email: 
+contact_form: "https://www.noduswatches.com/contact-us"
 contact_name: "Wesley Kwok"
 contact_title: "Managing Partner"
 founded: 2017
