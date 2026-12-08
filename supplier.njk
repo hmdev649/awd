@@ -1,0 +1,44 @@
+---
+pagination:
+  data: collections.supplierTypes
+  size: 1
+  alias: type
+permalink: "/suppliers/{{ type.slug }}/"
+navActive: "suppliers"
+eleventyComputed:
+  title: "{{ type.title }} | American Watchmaking Directory"
+---
+{% extends "base.njk" %}
+{% import "macros.njk" as m with context %}
+{%- set brands = type.brands -%}
+{%- set n = brands.length -%}
+{%- set description = n + " " + type.title | lower + " based in America: " + (brands | names(3)) + (" and more" if n > 3 else "") + ". Locations, founding years and links." -%}
+
+{% block head %}{{ m.mapAssets() }}{% endblock %}
+
+{% block main %}
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/suppliers/">Suppliers</a><span class="sep" aria-hidden="true">&rsaquo;</span><span aria-current="page">{{ type.name }}</span></nav>
+        <div class="page-intro">
+            <h1>{{ type.title }}</h1>
+            <p>{{ type.intro }} {{ n }} {{ "is" if n == 1 else "are" }} in the directory. <a href="/directory.html?product={{ type.product }}">Filter them in the directory</a>.</p>
+        </div>
+
+        {{ m.map(brands, "map-suppliers", "preview", "small") }}
+
+        <section class="section">
+            <div class="lgrid">
+                {% for b in brands %}{{ m.logoTile(b) }}{% endfor %}
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head"><h2>Other suppliers</h2><a href="/suppliers/">All &rarr;</a></div>
+            <div class="chip-list">
+                {% for t in collections.supplierTypes %}{% if t.slug != type.slug %}<a class="chip-link" href="/suppliers/{{ t.slug }}/">{{ t.name }} <span class="n">{{ t.brands.length }}</span></a>{% endif %}{% endfor %}
+            </div>
+        </section>
+
+        <p class="map-note">Know a supplier we're missing? <a href="/suggest/">Suggest a business</a>.</p>
+{% endblock %}
+
+{% block scripts %}{{ m.mapScripts() }}{% endblock %}

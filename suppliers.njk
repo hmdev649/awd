@@ -1,0 +1,35 @@
+---
+permalink: /suppliers/
+title: "Watch Strap, Part and Tool Suppliers | American Watchmaking Directory"
+description: "Watch strap makers, part and component suppliers, watchmaking tool suppliers and accessory makers based in the United States and Canada."
+navActive: "suppliers"
+---
+{% extends "base.njk" %}
+{% import "macros.njk" as m with context %}
+{%- set types = collections.supplierTypes -%}
+
+{% block main %}
+        <div class="page-intro">
+            <h1>Suppliers</h1>
+            <p>Besides watch brands and watchmakers, the directory lists businesses that make or supply straps, parts, tools and accessories. Pick a kind to see who's listed. A business can appear under more than one.</p>
+        </div>
+
+        <section class="section">
+            <div class="region-grid">
+                {% for t in types %}
+                <a class="region-tile" href="/suppliers/{{ t.slug }}/"><strong>{{ t.name }}</strong><span>{{ t.brands.length }}<span class="word"> listing{{ "s" if t.brands.length != 1 }}</span></span></a>
+                {% endfor %}
+            </div>
+        </section>
+
+        {% for t in types %}
+        <section class="section">
+            <div class="section-head"><h2>{{ t.name }}</h2><a href="/suppliers/{{ t.slug }}/">All {{ t.brands.length }} &rarr;</a></div>
+            <div class="lgrid">
+                {% for b in t.brands %}{% if loop.index <= 6 %}{{ m.logoTile(b) }}{% endif %}{% endfor %}
+            </div>
+        </section>
+        {% endfor %}
+
+        <p class="map-note">Know a supplier we're missing? <a href="/suggest/">Suggest a business</a>.</p>
+{% endblock %}

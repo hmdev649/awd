@@ -58,6 +58,25 @@ export default function (eleventyConfig) {
     return [...groups.values()].sort((a, b) => (a.country === b.country ? a.name.localeCompare(b.name) : a.country === "US" ? -1 : 1));
   });
 
+  // Supplier pages (/suppliers/<slug>/), one per non-watch product tag, built
+  // from each listing's `products`. Types with no listings are left out.
+  // { product, slug, name, title, intro, brands: [...] }
+  const SUPPLIER_TYPES = [
+    { product: "Straps", slug: "straps", name: "Straps", title: "Watch strap suppliers",
+      intro: "Businesses that make or sell watch straps and bands, from leather and canvas to rubber and metal." },
+    { product: "Components", slug: "parts", name: "Parts and components", title: "Watch part suppliers",
+      intro: "Businesses that make or supply watch parts, such as cases, buckles and machined parts." },
+    { product: "Tools", slug: "tools", name: "Tools", title: "Watchmaking tool suppliers",
+      intro: "Businesses that make or supply tools and equipment for watchmakers." },
+    { product: "Accessories", slug: "accessories", name: "Accessories", title: "Watch accessory suppliers",
+      intro: "Businesses that make or sell watch accessories, such as rolls, cases, stands and winders." },
+  ];
+  eleventyConfig.addCollection("supplierTypes", (api) => {
+    const brands = api.getFilteredByGlob("brands/*.md").filter(isListed).sort(byName);
+    return SUPPLIER_TYPES.map((t) => ({ ...t, brands: brands.filter((b) => (b.data.products || []).includes(t.product)) }))
+      .filter((t) => t.brands.length);
+  });
+
   // ---- Filters ----
   // {{ city | location(state, country) }} -> "Oakland, CA" (or the country if both are blank)
   eleventyConfig.addFilter("location", (city, state, country) =>

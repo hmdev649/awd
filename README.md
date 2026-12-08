@@ -21,6 +21,7 @@ The site is static and costs nothing to run beyond the domain. Each brand is a t
 | `index.njk` | Homepage: search, stats, brand of the week, recently added, map preview. |
 | `directory.njk` + `js/directory.js` | The directory. Every card is rendered at build time; the script filters, counts and sorts them and keeps filters in the URL (e.g. `/directory.html?region=US-TX&product=Watches`). |
 | `map.njk`, `states.njk`, `state.njk` + `js/map.js` | The map, the state/province index, and one page per state or province at `/states/<name>/`. Maps use MapLibre with free OpenFreeMap tiles (no API key). |
+| `suppliers.njk`, `supplier.njk` | The supplier index at `/suppliers/` and one page per kind (straps, parts, tools, accessories), built from each listing's `products`. The kinds, their URLs and intros are in `SUPPLIER_TYPES` in `eleventy.config.js`; a kind with no listings gets no page. |
 | `suggest.njk`, `update.njk`, `contact.njk` + `js/forms.js` | Forms. All post to Formspree; `?brand=Name` pre-fills the update form. |
 | `about.njk`, `faqs.njk`, `privacy.njk`, `terms.njk` | Text pages. |
 | `brands.json.11ty.js`, `american-watch-makers.csv.11ty.js` | Generate the `/brands.json` and `/american-watch-makers.csv` data exports. |
