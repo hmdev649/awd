@@ -716,3 +716,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .notfound { max-width: 640px; }
 .notfound .hero-search { margin: 20px 0 16px; }
+.notfound-quote { margin: 32px 0 0; padding-top: 20px; border-top: 1px solid var(--line); }
+.notfound-quote blockquote { margin: 0; }
+.page-intro .notfound-quote p { font-size: var(--text-md); font-style: italic; color: var(--ink); line-height: 1.6; }
+.notfound-quote figcaption { margin-top: 6px; font-size: var(--text-xs); color: var(--muted); }

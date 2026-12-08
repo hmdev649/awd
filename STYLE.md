@@ -69,6 +69,7 @@ Reuse these; don't restyle them per page.
 - **Directory results line**: the count ("Showing 12 of 215") and "Clear all filters" on the left, the Sort dropdown on the right with its label beside it. Sort is not inside the filter panel.
 - **Maps**: United States pins and clusters are `--ink`, Canadian ones `--brass`, and the two are clustered separately so a count never mixes countries. Pins placed only at state level are hollow. Maps showing both countries get a color key underneath. The full map has a row of company type filter pills (`.map-filter`, the same `.fchip` pills as the directory) above it; picking one redraws the pins and updates the count line under the map.
 - **Photo gallery** (`.gallery`, brand pages): up to three photos in one row, 4:3, `--radius` corners, with an optional caption and credit.
+- **Quote** (`.notfound-quote`, 404 page): a line above, the quote in `--text-md` italic ink, and the source underneath in `--text-xs` `--muted`. Use public-domain quotes only.
 - **Expandable rows** (`.faq`): a line above each row, a "+" or "−" on the right, and an "Expand all" button above the list.
 
 ## Layout and phones
