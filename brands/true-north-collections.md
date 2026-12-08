@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "true-north-collections.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mecha-quartz"]
 price_range: ""
 sources: ["https://www.truenorthcollections.com/pages/about", "https://www.truenorthcollections.com/policies/contact-information", "https://independentwatchmaking.com/"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

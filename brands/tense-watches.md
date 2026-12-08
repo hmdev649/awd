@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "tense-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://www.tensewatch.ca/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Tense Watches says it has handcrafted wooden watches in the Vancouver area since 1971. The brand says each watch is made from 100% recycled or reclaimed wood and uses a Swiss Ronda or Japanese Miyota movement. The company is a member of 1% for the Planet.

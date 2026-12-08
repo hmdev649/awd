@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "ares.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://www.areswatches.com"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 ARES Watch Company is a tool-watch brand in Stanwood, Washington. Its lineup centers on rugged divers such as the Diver-1, often with Cerakote-coated cases.

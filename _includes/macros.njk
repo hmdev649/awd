@@ -26,6 +26,7 @@
    data-country="{{ d.country }}"
    data-region="{{ (d.country + '-' + d.state) if d.state else '' }}"
    data-products="{{ d.products | join('|') }}"
+   data-movements="{{ (d.movements or []) | join('|') }}"
    data-founded="{{ d.founded or '' }}"
    data-verified="{{ '1' if d.verified else '' }}"
    data-record="{{ '1' if d.made_here else '' }}">

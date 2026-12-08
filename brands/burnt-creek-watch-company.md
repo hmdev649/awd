@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "burnt-creek-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://burntcreekwatch.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-15"
+last_updated: "2026-12-08"
 added: "2026-11-15"
 ---
 Burnt Creek Watch Company was founded in Bismarck and calls itself "North Dakota's one and only watch company." It says it builds watches for people who spend real time outdoors, with "solid materials" and "proven movements". It also sells apparel.

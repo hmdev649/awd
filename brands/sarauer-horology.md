@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: 
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.sarauerhorology.ca/about", "https://monochrome-watches.com/introducing-aaron-sarauer-ref-119c-saskatoon-saskatchewan-canada-independent-watchmaker-guilloche-unitas-6498-handwound-spec-price"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

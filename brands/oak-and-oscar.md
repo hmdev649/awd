@@ -15,11 +15,11 @@ logo: "oak-and-oscar.png"
 status: "active"
 verified: "2025-10-21"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://oakandoscar.com/pages/our-team"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Oak & Oscar is an independent watch company founded in Chicago in 2015. Its models include the Atwood Chronograph, the Olmsted and the Humboldt GMT, along with hand-painted dial pieces. It also makes straps and accessories, and sees customers by appointment.

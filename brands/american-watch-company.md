@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "american-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "solar", "smart"]
 price_range: ""
 sources: ["https://www.americanwatch.com/about-us/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 American Watch Company is a Los Angeles company that describes itself as a private-label watch manufacturer. It started in 1988 and makes custom watches, private-label timepieces and smartwatches for other brands.

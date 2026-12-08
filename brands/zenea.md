@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "zenea.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://thecalibratedwrist.com/2023/10/06/jason-hutton-and-zenea-watches/", "https://www.zeneawatches.com/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 ZENEA is a Toronto brand that says it designs its watches in Canada and has them made in Switzerland. It makes automatic watches with contemporary, classically inspired styling, such as the ULA Diver.

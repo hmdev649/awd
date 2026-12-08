@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "alexander-james.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://alexanderjameswatches.com/pages/about"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-10-05"
 ---
 Alexander James is a one-person watch brand in Chicago. The brand says its founder, AJ, designs and builds every watch himself. He began by modding Seiko watches, started having his own parts made when the colors he wanted didn't exist, and opened a parts store before launching the watch brand in 2015.

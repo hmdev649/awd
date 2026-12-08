@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "jose-cermeno.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.josecermeno.com/en/the-watchmaker", "https://thecalibratedwrist.com/2025/03/27/jose-cermeno-the-artisan-watchmaker-of-montreal/", "https://www.josecermeno.com"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 José Cermeño designs and assembles watches in Montreal and combines watchmaking with leather goods. His Losange collection has hand-stitched leather dials, made in limited editions of 25 pieces.

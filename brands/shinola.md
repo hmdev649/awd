@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "shinola.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://www.shinola.com"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Shinola was founded in Detroit in 2011 with the stated goal of bringing watchmaking back to the United States. It assembles watches in Detroit, and also makes leather goods, bicycles and audio products.

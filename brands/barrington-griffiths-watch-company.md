@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "barrington-griffiths-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.avenuecalgary.com/shopping-style/barrington-griffiths-watch-company-the-sandon", "https://bgwatch.com"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Barrington Griffiths Watch Company makes automatic watches in Calgary, Alberta, where they are designed and hand-assembled. It has made partnership editions, including a watch for the Canadian Ski Patrol.

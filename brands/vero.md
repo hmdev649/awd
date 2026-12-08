@@ -15,11 +15,11 @@ logo: "vero.png"
 status: "active"
 verified: "2025-10-21"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "solar"]
 price_range: ""
 sources: ["https://vero-watch.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 VERO Watch Company was founded in Portland, Oregon, in 2015 to show that well-made watches don't have to be expensive or boring. It makes adventure watches inspired by nature, such as the Workhorse and the Tide Tracker. It has also made collaborations with Smokey Bear and Realtree.

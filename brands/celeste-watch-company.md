@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "celeste-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://celestewatch.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Celeste Watch Company is a woman-owned watch company in Springfield, Oregon, that specializes in hand-decorated dials. Its quartz and automatic watches feature abalone, mother-of-pearl, wood and enamel dials, with themes from sea life and wildlife to zodiac signs. It also makes custom pet portraits and other commissions.

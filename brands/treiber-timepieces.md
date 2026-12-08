@@ -15,11 +15,11 @@ logo: "treiber-timepieces.png"
 status: "active"
 verified: "2025-10-21"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.treibertimepieces.com/our-story"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Treiber Timepieces is a San Francisco brand that makes watches inspired by classic cars, which it says are assembled by hand in California.

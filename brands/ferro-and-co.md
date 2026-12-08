@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "ferro-and-co.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "mecha-quartz"]
 price_range: ""
 sources: ["https://www.ferrowatches.com"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Ferro & Company has designed watches in Vancouver since 2014. Its affordable designs are inspired by vintage watches, especially 1970s styles, with models such as the Time Master 70, the Race Master chronograph and the Distinct.

@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "rpaige-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.rpaigewatch.com/about-us/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Rpaige Watches is the Honolulu brand of Richard Paige, a fourth-generation watchmaker. He founded several California watch stores, including Paris 1925 in San Francisco, and founded TimeZone.com, a pioneering online community for watch enthusiasts, where he also ran an online watch-repair school.

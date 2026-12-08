@@ -15,11 +15,11 @@ logo: "abingdon.png"
 status: "active"
 verified: "2025-10-21"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://abingdonco.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Abingdon Co. makes tool watches for women, aimed at pilots, scuba divers, race car drivers, mechanics and travelers. The idea goes back to 2006, when pilot Abingdon Mullin heard fellow women pilots and mechanics asking for a fully functional aviator's watch that suited them.

@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "praesidus.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "mecha-quartz"]
 price_range: ""
 sources: ["https://praesidus.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-10-05"
 ---
 Praesidus is a Phoenix brand founded in 2019 that makes WWII-inspired field watches that it says are designed with veterans and assembled in the USA. Its first watch was a near-exact replica of the A-11 that veteran Tom Rice lost in the ocean when he deployed into Normandy on D-Day.

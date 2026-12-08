@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "camp-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://campwatches.com/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Camp Watches is a Los Angeles brand founded in 2024. It says it designs its watches in LA and has them made in Switzerland.

@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "prevail-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["quartz"]
 price_range: ""
 sources: ["https://prevailwatches.com/pages/about-us", "https://windupwatchfair.com/brands"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

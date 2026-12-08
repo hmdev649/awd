@@ -1,6 +1,6 @@
 // Directory page. Every brand card is already in the HTML (rendered at build
 // time); this script filters, counts and sorts them, and keeps the current
-// filters in the URL (?q=&product=&country=&region=&era=&verified=&record=&sort=; region and
+// filters in the URL (?q=&product=&movement=&country=&region=&era=&verified=&record=&sort=; region and
 // era can hold several values, comma-separated) so a filtered
 // view can be shared or linked to.
 (function () {
@@ -13,12 +13,13 @@
         country: el.dataset.country,
         region: el.dataset.region,
         products: el.dataset.products ? el.dataset.products.split('|') : [],
+        movements: el.dataset.movements ? el.dataset.movements.split('|') : [],
         founded: el.dataset.founded ? Number(el.dataset.founded) : null,
         verified: el.dataset.verified === '1',
         record: el.dataset.record === '1',
     }));
 
-    const DEFAULTS = { q: '', product: '', country: '', region: '', era: '', verified: '', record: '', sort: 'name' };
+    const DEFAULTS = { q: '', product: '', movement: '', country: '', region: '', era: '', verified: '', record: '', sort: 'name' };
     const state = { ...DEFAULTS };
 
     // ---- read initial state from the URL ----
@@ -39,11 +40,13 @@
     const eraOf = (y) => (y == null ? null : y < 1950 ? 'pre-1950' : y < 2000 ? '1950-1999' : y < 2020 ? '2000-2019' : '2020-plus');
 
     const productChips = [...$('product-chips').querySelectorAll('.fchip')];
+    const movementChips = $('movement-chips') ? [...$('movement-chips').querySelectorAll('.fchip')] : [];
 
     // ---- matching ----
     const tests = {
         q: (c) => !state.q || state.q.toLowerCase().split(/\s+/).every((w) => c.search.includes(w)),
         product: (c) => !state.product || c.products.includes(state.product),
+        movement: (c) => !state.movement || c.movements.includes(state.movement),
         country: (c) => !state.country || c.country === state.country,
         region: (c) => !state.region || regions().includes(c.region),
         era: (c) => !state.era || list('era').includes(eraOf(c.founded)),
@@ -75,13 +78,13 @@
         for (const c of sorted) { c.el.hidden = !shown.includes(c); frag.appendChild(c.el); }
         grid.appendChild(frag);
 
-        const active = ['q', 'product', 'country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
+        const active = ['q', 'product', 'movement', 'country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
         $('results-info').textContent = shown.length === cards.length
             ? `Showing all ${cards.length}`
             : `Showing ${shown.length} of ${cards.length}`;
         $('no-results').hidden = shown.length > 0;
         $('clear-all').hidden = active === 0;
-        const moreActive = ['country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
+        const moreActive = ['movement', 'country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
         $('active-count').textContent = moreActive ? ` (${moreActive})` : '';
 
         // product chips
@@ -92,6 +95,15 @@
             chip.setAttribute('aria-pressed', String(v === state.product));
             const n = v ? pc[v] || 0 : pTotal;
             if (v) { chip.querySelector('.n').textContent = n; chip.disabled = n === 0 && v !== state.product; }
+        }
+
+        // movement chips
+        const mc = countBy('movement', (c) => c.movements);
+        const mTotal = cards.filter((c) => matches(c, 'movement')).length;
+        for (const chip of movementChips) {
+            const v = chip.dataset.value;
+            chip.setAttribute('aria-pressed', String(v === state.movement));
+            if (v) { const n = mc[v] || 0; chip.querySelector('.n').textContent = n; chip.disabled = n === 0 && v !== state.movement; }
         }
 
         // verified chip
@@ -156,6 +168,7 @@
     let typing;
     $('q').addEventListener('input', (e) => { clearTimeout(typing); typing = setTimeout(() => set('q', e.target.value.trim()), 120); });
     for (const chip of productChips) chip.addEventListener('click', () => set('product', chip.dataset.value));
+    for (const chip of movementChips) chip.addEventListener('click', () => set('movement', chip.dataset.value));
     $('country').addEventListener('change', (e) => {
         state.country = e.target.value;
         if (state.country) setList('region', regions().filter((r) => r.startsWith(state.country + '-')));
@@ -184,7 +197,7 @@
         const open = panel.classList.toggle('open');
         e.currentTarget.setAttribute('aria-expanded', String(open));
     });
-    if (state.country || state.region || state.era || state.verified || state.record) {
+    if (state.movement || state.country || state.region || state.era || state.verified || state.record) {
         $('more-filters').classList.add('open');
         $('filters-toggle').setAttribute('aria-expanded', 'true');
     }

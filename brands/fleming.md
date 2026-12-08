@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "fleming.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.fleming.watch"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Fleming is an independent New York watch brand that pairs traditional watchmaking craft with contemporary design. Its Series 1 Mark II comes in editions such as Redwood and Pacific.

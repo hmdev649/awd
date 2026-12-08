@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: ""
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://mountwestwatchco.com/", "https://www.thetimebum.com/2026/02/mount-west-summit-v1.html", "https://www.primerpeak.com/?p=45601", "https://www.timepieceshow.com/toronto"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

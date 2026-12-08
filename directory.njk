@@ -71,6 +71,18 @@ eras:
                         </fieldset>
                     </div>
                 </div>
+                {%- set mvFacet = collections.brands | facet("movements") %}
+                {%- if mvFacet.length %}
+                <div class="movement-group">
+                    <span class="label" id="movement-label">Movement</span>
+                    <div class="chip-row" role="group" aria-labelledby="movement-label" id="movement-chips">
+                        <button type="button" class="fchip" data-value="" aria-pressed="true">Any</button>
+                        {%- for f in mvFacet %}
+                        <button type="button" class="fchip" data-value="{{ f.value }}" aria-pressed="false">{{ f.value | capitalize }} <span class="n">{{ f.count }}</span></button>
+                        {%- endfor %}
+                    </div>
+                </div>
+                {%- endif %}
                 <div class="verified-group">
                     <span class="label" id="verified-label">Brand input</span>
                     <div class="chip-row" role="group" aria-labelledby="verified-label">

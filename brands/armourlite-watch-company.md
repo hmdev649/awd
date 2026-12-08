@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "armourlite-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://www.armourlite.com/about"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 ArmourLite is an American company in North Miami Beach, Florida, that makes tough, tritium-lit watches. The brand says its watches use Swiss tritium gas tubes, which glow constantly without needing light to charge them.

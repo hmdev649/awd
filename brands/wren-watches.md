@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "wren-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://wrenwatches.com/pages/our-story"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Wren is an independent New York brand that makes automatic watches in small numbered runs, which it describes as Swiss made. It started with the Diver One. Its range now includes the Diver 38 and the Vessel, limited to 150 pieces per dial.

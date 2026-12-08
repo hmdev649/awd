@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "jn-shapiro.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.jnshapirowatches.com/joshua-shapiro/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 J.N. Shapiro is the Los Angeles brand of Joshua Shapiro, who began by making engine-turned (guilloché) dials for other watchmakers. In 2018 he launched the Infinity Series, known for complex engine-turned dials. In 2021 it produced what the brand says were the first tantalum watch cases made outside Switzerland.

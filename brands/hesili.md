@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "hesili.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://hesiliny.com/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 HESILI is a New York brand that sells affordable watches it describes as Swiss made. Its first collection has lacquered dials in classic colors under a double-domed sapphire crystal.

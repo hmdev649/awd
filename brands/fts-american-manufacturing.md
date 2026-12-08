@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "fts-american-manufacturing.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "solar"]
 price_range: ""
 sources: ["https://www.ftsusa.us/about-us/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 FTS USA is a Mesa, Arizona, company that describes itself as a watch manufacturer helping brands move production to the United States. It says it designs, engineers, sources, builds and tests watches for client brands.

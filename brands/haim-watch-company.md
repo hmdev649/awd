@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "haim-watch-company.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "mecha-quartz"]
 price_range: ""
 sources: ["https://haimwatchco.com/"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Haim Watch Company is a small boutique brand in Chicago. Its stated mission is to make watchmaking accessible to everyone.

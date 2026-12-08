@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "beauregard.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["quartz"]
 price_range: ""
 sources: ["https://beauregard.ch/", "https://thecalibratedwrist.com/2026/09/17/the-horology-of-alexandre-beauregard/", "https://www.timepieceshow.com/toronto"]
 instagram_posts: []
-last_updated: "2026-11-16"
+last_updated: "2026-12-08"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

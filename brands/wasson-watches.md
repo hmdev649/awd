@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "wasson-watches.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://wassonwatch.com/pages/about"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Wasson Watch Co. is a veteran-owned, Christian watch company in Dallas, Texas. It makes military-inspired field watches with movements it describes as Swiss made, Dominion dive watches and a 250th Anniversary watch.

@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "axia-watch.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://axiatime.com"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-10-05"
 ---
 AXIA Time is a Warren, New Jersey brand that says it designs its watches in the US and has them made in Switzerland. It focuses on commemorative and sports watches.

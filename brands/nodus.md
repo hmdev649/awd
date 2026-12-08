@@ -15,11 +15,11 @@ logo: "nodus.png"
 status: "active"
 verified: "2025-10-28"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.noduswatches.com"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Nodus is a Los Angeles brand founded in 2017 that develops its designs through hands-on research and testing. Its range includes the Sector II pilot and sport watches and the Deep tool watch. It has collaborated with Raven Watches on the Trailtrekker.

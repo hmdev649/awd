@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "original-grain.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz", "solar"]
 price_range: ""
 sources: ["https://www.originalgrain.com/pages/about-the-brand"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Original Grain was started in San Diego in 2013 by brothers Ryan and Andrew Beltran. It makes watches that pair stainless steel with reclaimed wood and other unusual materials, such as charred whiskey barrels. The brand plants a tree for every watch sold.

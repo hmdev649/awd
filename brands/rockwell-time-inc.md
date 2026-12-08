@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "rockwell-time-inc.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://rockwelltime.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Rockwell Time is a Woods Cross, Utah, brand founded in 2007. It makes large, bold sport watches, and also sells sunglasses and apparel.

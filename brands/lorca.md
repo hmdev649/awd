@@ -15,11 +15,11 @@ logo: "lorca.png"
 status: "active"
 verified: "2025-10-30"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://lorcawatches.com/pages/about"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Lorca is a New York brand founded by recording artist Jesse Marchant, the son of a Swiss mother and a Canadian father. He started it after touring Europe without the travel watch he wanted.

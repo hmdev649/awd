@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "cornell-watch-co.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.cornellwatchcompany.com"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Cornell Watch Co. is a Chicago brand whose first watch is the Lozier.

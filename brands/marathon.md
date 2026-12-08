@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "marathon.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://en.wikipedia.org/wiki/Marathon_Watch", "https://www.marathonwatch.com/pages/faq", "https://www.marathonwatch.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-11-09"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Marathon traces its roots to 1904, when the Wein family started Weinstrum Watch (later Wein Brothers). Morris Wein founded Marathon Watch in 1939. Still family-run, it is based in Vaughan, Ontario.

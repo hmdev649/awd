@@ -14,11 +14,11 @@ products: ["Watches"]
 logo: "mercer-watch-co.png"
 status: "active"
 made_in_america: ""
-movements: []
+movements: ["mechanical", "mecha-quartz"]
 price_range: ""
 sources: ["https://mercerwatch.co"]
 instagram_posts: []
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 added: "2025-09-29"
 ---
 Mercer Watch Company is a Princeton, New Jersey, brand founded in 2014. It makes watches such as the Lexington Chronograph, and also sells straps.
