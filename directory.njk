@@ -75,6 +75,7 @@ eras:
                     <span class="label" id="verified-label">Brand input</span>
                     <div class="chip-row" role="group" aria-labelledby="verified-label">
                         <button type="button" class="fchip" id="verified-chip" aria-pressed="false">Details confirmed by the brand <span class="n"></span></button>
+                        {% if collections.brands | withRecord | length %}<button type="button" class="fchip" id="record-chip" aria-pressed="false">Made-in record from the brand <span class="n"></span></button>{% endif %}
                     </div>
                 </div>
             </div>

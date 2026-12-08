@@ -10,7 +10,8 @@
 {%- endif -%}
 {%- set ogImage = ("/images/logos/" + logo) if logo else site.ogImage -%}
 {%- set navActive = "directory" -%}
-{%- set tier = tiers[made_in_america] if made_in_america else null -%}
+{#- The made-in record replaces the old badge wherever a brand has one -#}
+{%- set tier = tiers[made_in_america] if (made_in_america and not made_here) else null -%}
 {%- set regionGroup = collections.regions | regionGroup(region) -%}
 
 {% block head %}
@@ -59,6 +60,7 @@
                         {%- if region %}{% if city %}{{ city }}, {% endif %}<a href="{{ region | regionUrl }}">{{ region.name }}</a>, {{ country | countryName }}{% else %}{{ loc }}{% endif -%}
                     </p>
                     {% if verified %}<span class="chip verified" title="{{ name }} confirmed the details on this listing on {{ verified | readableDate }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Details confirmed by the brand</span>{% endif %}
+                    {% if record %}<a class="chip record" href="#made-here" title="What {{ name }} told us on {{ record.as_of | readableDate }} about where its watches are made"><span class="rglyph">{{ m.recordGlyph() }}</span>Made-in record from the brand</a>{% endif %}
                     {% if status and statusLabels[status] %}<span class="chip status {{ status }}">{{ statusLabels[status] }}</span>{% endif %}
                 </div>
             </header>
@@ -73,6 +75,7 @@
                         {% if products and products.length %}<dt>Makes</dt><dd>{{ products | join(", ") }}</dd>{% endif %}
                         {% if movements and movements.length %}<dt>Movements</dt><dd>{{ movements | join(", ") | capitalize }}</dd>{% endif %}
                         {% if verified %}<dt>Confirmed</dt><dd>Details confirmed by {{ name }}, {{ verified | readableDate }}</dd>{% endif %}
+                        {% if record %}<dt>Made-in record</dt><dd><a href="#made-here">From {{ name }}, {{ record.as_of | readableDate }}</a></dd>{% endif %}
                         {% if tier %}<dt>Made in America (brand says)</dt><dd>{{ tier.label }}</dd>{% endif %}
                     </dl>
                     {% if website or instagram or email %}
@@ -125,6 +128,32 @@
                         <div class="placeholder">
                             <p>We're still writing this profile. Know {{ name }} well, or work there? <a href="/update/?brand={{ name | urlencode }}">Send us details</a> about what they make and where it's made.</p>
                         </div>
+                        {% endif %}
+
+                        {% if record %}
+                        <section class="record" id="made-here" aria-labelledby="made-here-h">
+                            <h2 id="made-here-h"><span class="rglyph">{{ m.recordGlyph() }}</span>Where it's made, according to {{ name }}</h2>
+                            {% if record.multi %}<p class="record-hint">Swipe the table sideways to see each model.</p>{% endif %}
+                            <div class="record-scroll" tabindex="0" aria-label="Made-in record table">
+                            <table class="record-table{% if record.multi %} multi{% endif %}">
+                                <thead><tr><td></td>{% for c in record.columns %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead>
+                                {%- for g in record.groups %}
+                                <tbody>
+                                    <tr class="record-group"><th scope="colgroup" colspan="{{ record.columns.length + 1 }}">{{ g.name }}</th></tr>
+                                    {%- for r in g.rows %}
+                                    <tr><th scope="row">{{ r.label }}</th>
+                                        {%- for c in r.cells %}<td class="{{ 'home' if c.home else ('away' if c.stated else 'none') }}{{ ' differs' if record.multi and c.stated and c.own and not loop.first }}">
+                                            {%- if c.stated %}<span class="rdot" aria-hidden="true"></span>{{ c.name }}{% if c.detail or c.by %}<small>{{ c.detail }}{% if c.detail and c.by %} · {% endif %}{{ c.by }}</small>{% endif %}{% else %}Not stated{% endif -%}
+                                        </td>{% endfor %}
+                                    </tr>
+                                    {%- endfor %}
+                                </tbody>
+                                {%- endfor %}
+                            </table>
+                            </div>
+                            <p class="record-key"><span><span class="rdot home" aria-hidden="true"></span>United States or Canada</span><span><span class="rdot away" aria-hidden="true"></span>Another country</span>{% if record.multi %}<span><strong>Bold</strong>: differs from the other models</span>{% endif %}</p>
+                            <p class="record-note">{{ name }} told us this on {{ record.as_of | readableDate }}{% if record.source %} ({% if record.sourceIsLink %}<a href="{{ record.source }}" target="_blank" rel="noopener">source</a>{% else %}{{ record.source }}{% endif %}){% endif %}. We publish it as the brand's own statement and haven't checked it. "Not stated" means the brand hasn't said, not that the work happens elsewhere. <a href="/update/?brand={{ name | urlencode }}">Something out of date?</a></p>
+                        </section>
                         {% endif %}
 
                         {% if sources and sources.length %}

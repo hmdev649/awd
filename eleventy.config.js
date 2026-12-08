@@ -151,6 +151,7 @@ export default function (eleventyConfig) {
     const list = extra.length > 1 ? `${extra.slice(0, -1).join(", ")} and ${extra.at(-1)}` : extra.join("");
     return { states, rest: list, text: `${states} state${states === 1 ? "" : "s"}${list ? `, plus ${list}` : ""}` };
   });
+  eleventyConfig.addFilter("withRecord", (brands) => brands.filter((b) => b.data.made_here));
   eleventyConfig.addFilter("others", (brands, self) => brands.filter((b) => b.url !== self));
 
   // "Houston (3), Austin (2)" style city breakdown

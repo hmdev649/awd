@@ -12,7 +12,8 @@ The site is static and costs nothing to run beyond the domain. Each brand is a t
 | `images/logos/` | Original brand logos, referenced by each brand's `logo:` field. The build makes small WebP copies in `/img/logos/`. |
 | `_data/places.json` | Map coordinates for each "City, State" in the brand files. Fill it in with `npm run geocode`. |
 | `_data/regions.js` | US state and Canadian province codes → names and URL slugs. |
-| `_data/tiers.js` | Labels and explanations for the `made_in_america` badge. |
+| `_data/tiers.js` | Labels and explanations for the old `made_in_america` badge, which the made-in record replaces. |
+| `lib/made-here.js` | The made-in record (`made_here`): the list of parts, assembly stages and country codes, its checks, and how the brand-page table is laid out. |
 | `_data/site.js` | Site name, navigation, Formspree form address, Google Analytics ID. |
 | `_includes/base.njk` | Shared page layout: header, footer, link-preview tags. |
 | `_includes/macros.njk` | Shared pieces: brand card, logo, map. |
@@ -57,6 +58,15 @@ listed: false               # optional: keep the file but leave the brand off th
 verified: ""                # date the brand confirmed its details (intake form or email), YYYY-MM-DD
 made_in_america: ""         # designed, assembled, manufactured, components
 movements: []               # mechanical, quartz, mecha-quartz, solar, smart
+made_here:                  # optional: what the brand told us about where its watches are made (see lib/made-here.js)
+  as_of: "2026-12-10"       # when the brand told us
+  source: "Reply to our confirmation email"   # or a link to the brand's own page
+  design: "US"              # country codes: US, CA, CH, JP, CN ...
+  default:                  # applies to every model unless a model below says otherwise
+    parts: { movement: { where: "CH", detail: "Sellita SW200" }, case: { where: "US", by: "in-house" } }
+    stages: { T2: "US", T3: "US" }   # T0 jewels fitted, T1 movement assembled, T2 cased, T3 strap and final checks
+  models:                   # only the models that differ
+    - { name: "Field GMT", parts: { dial: { where: "US" } } }
 price_range: ""
 sources: []                 # URLs the facts came from
 instagram_posts: []         # links to our posts featuring this brand

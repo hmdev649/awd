@@ -1,6 +1,6 @@
 // Directory page. Every brand card is already in the HTML (rendered at build
 // time); this script filters, counts and sorts them, and keeps the current
-// filters in the URL (?q=&product=&country=&region=&era=&verified=&sort=; region and
+// filters in the URL (?q=&product=&country=&region=&era=&verified=&record=&sort=; region and
 // era can hold several values, comma-separated) so a filtered
 // view can be shared or linked to.
 (function () {
@@ -15,15 +15,17 @@
         products: el.dataset.products ? el.dataset.products.split('|') : [],
         founded: el.dataset.founded ? Number(el.dataset.founded) : null,
         verified: el.dataset.verified === '1',
+        record: el.dataset.record === '1',
     }));
 
-    const DEFAULTS = { q: '', product: '', country: '', region: '', era: '', verified: '', sort: 'name' };
+    const DEFAULTS = { q: '', product: '', country: '', region: '', era: '', verified: '', record: '', sort: 'name' };
     const state = { ...DEFAULTS };
 
     // ---- read initial state from the URL ----
     const params = new URLSearchParams(location.search);
     for (const k of Object.keys(DEFAULTS)) if (params.get(k)) state[k] = params.get(k);
     if (state.verified !== '1') state.verified = '';
+    if (state.record !== '1') state.record = '';
 
     // Multi-choice filters (states, which include Canadian provinces, and founding eras) are kept as comma-separated strings
     const list = (k) => (state[k] ? state[k].split(',') : []);
@@ -46,6 +48,7 @@
         region: (c) => !state.region || regions().includes(c.region),
         era: (c) => !state.era || list('era').includes(eraOf(c.founded)),
         verified: (c) => !state.verified || c.verified,
+        record: (c) => !state.record || c.record,
     };
     const matches = (c, except) => Object.entries(tests).every(([k, t]) => k === except || t(c));
 
@@ -72,13 +75,13 @@
         for (const c of sorted) { c.el.hidden = !shown.includes(c); frag.appendChild(c.el); }
         grid.appendChild(frag);
 
-        const active = ['q', 'product', 'country', 'region', 'era', 'verified'].filter((k) => state[k]).length;
+        const active = ['q', 'product', 'country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
         $('results-info').textContent = shown.length === cards.length
             ? `Showing all ${cards.length}`
             : `Showing ${shown.length} of ${cards.length}`;
         $('no-results').hidden = shown.length > 0;
         $('clear-all').hidden = active === 0;
-        const moreActive = ['country', 'region', 'era', 'verified'].filter((k) => state[k]).length;
+        const moreActive = ['country', 'region', 'era', 'verified', 'record'].filter((k) => state[k]).length;
         $('active-count').textContent = moreActive ? ` (${moreActive})` : '';
 
         // product chips
@@ -97,6 +100,15 @@
         vChip.setAttribute('aria-pressed', String(state.verified === '1'));
         vChip.querySelector('.n').textContent = vn;
         vChip.disabled = vn === 0 && !state.verified;
+
+        // made-in record chip
+        const rChip = $('record-chip');
+        if (rChip) {
+            const rn = cards.filter((c) => c.record && matches(c, 'record')).length;
+            rChip.setAttribute('aria-pressed', String(state.record === '1'));
+            rChip.querySelector('.n').textContent = rn;
+            rChip.disabled = rn === 0 && !state.record;
+        }
 
         // select options with counts
         const cc = countBy('country', (c) => [c.country]);
@@ -150,6 +162,7 @@
         render();
     });
     $('verified-chip').addEventListener('click', () => set('verified', state.verified ? '' : '1'));
+    if ($('record-chip')) $('record-chip').addEventListener('click', () => set('record', state.record ? '' : '1'));
     // Each checklist opens and closes like a dropdown
     for (const [k, boxes] of [['region', regionBoxes], ['era', eraBoxes]]) {
         for (const box of boxes) box.addEventListener('change', () => {
@@ -171,7 +184,7 @@
         const open = panel.classList.toggle('open');
         e.currentTarget.setAttribute('aria-expanded', String(open));
     });
-    if (state.country || state.region || state.era || state.verified) {
+    if (state.country || state.region || state.era || state.verified || state.record) {
         $('more-filters').classList.add('open');
         $('filters-toggle').setAttribute('aria-expanded', 'true');
     }

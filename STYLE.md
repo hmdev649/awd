@@ -19,7 +19,7 @@ Warm, quiet and plain: cream page, paper-colored panels, white cards, one dark s
 | `--ink-dark` | Button hover only |
 | `--muted` | Secondary text: intros, captions, meta lines, counts |
 | `--line` | Borders and dividers |
-| `--brass` | Small uppercase accent labels ("Brand of the week"), the decision chip, and Canadian pins and clusters on maps |
+| `--brass` | Small uppercase accent labels ("Brand of the week"), the decision chip, the "Made-in record from the brand" mark, and Canadian pins and clusters on maps |
 | `--ok` (green) | "Details confirmed by the brand" only |
 | `--alert` (red) | "No longer trading" only |
 | `--info` (blue) | "Coming soon" and "Open question" only |
@@ -64,6 +64,8 @@ Reuse these; don't restyle them per page.
 - **Pills**: filter pills (`.fchip`) and link pills (`.chip-link`) are the same size (about 36px tall), white, with a 2px `--line` border, `--text-sm` text at weight 600, and a muted count after the label. When selected, a pill fills with ink.
 - **Status chips** (`.chip`): small and fully rounded. Status chips have a colored outline.
 - **"Details confirmed by the brand" mark**: always a filled green circle with a white check. It's small beside a name on cards and inside the outlined chip on brand pages. It must stay visible when a name is cut off.
+- **"Made-in record from the brand" mark**: always a brass rounded square with a white parts-list glyph, never a tick, so it can't be mistaken for the green confirmed mark. It's small beside a name on cards (after the green mark when both apply) and inside a brass outlined chip on brand pages, which links to the record.
+- **Made-in record table**: parts and stages down the side, "All models" plus one column per model that differs. A filled ink dot means the United States or Canada, a hollow one another country, and no dot "Not stated" in muted text. Values that differ from the other models are bold. On phones the table scrolls sideways inside its box, with a hint above it.
 - **Term lists** (`dl.claims`): bold term, plain ink definition, and a 3px ink bar down the left of each pair.
 - **Site mark**: the round AWD mark (the favicon image) sits before the site name in the header, 40px on desktop and 28px on phones.
 - **Directory results line**: the count ("Showing 12 of 215") and "Clear all filters" on the left, the Sort dropdown on the right with its label beside it. Sort is not inside the filter panel.
