@@ -8,7 +8,7 @@ instagram: "https://www.instagram.com/carignanwatch/"
 email: "info@cwrnh.com"
 contact_name: "Denis Carignan"
 contact_title: "Owner"
-founded: 
+founded: 1996
 revived: 
 products: ["Restoration", "Components"]
 logo: "carignan-watch-company.png"
@@ -18,9 +18,7 @@ movements: []
 price_range: ""
 sources: ["https://cwrnh.com/about-our-watch-repair-business/"]
 instagram_posts: []
-last_updated: "2026-12-08"
+last_updated: "2026-12-09"
 added: "2026-11-07"
 ---
-Carignan Watch Company is a watch restoration shop and parts maker in Belmont, New Hampshire. Denis Carignan started it in 1996, after years of repairing watches as a hobby.
-
-The shop services luxury Swiss watches as well as antique and fusee watches, both American and European. It will make obsolete parts that can no longer be bought.
+Carignan Watch Company is a watch restoration shop in Belmont, New Hampshire, founded by Denis Carignan in 1996. The shop says it specializes in restoring vintage and antique watches, both American and European, and that its work includes dial refinishing, case repair by laser welding, electroplating and making obsolete parts.
