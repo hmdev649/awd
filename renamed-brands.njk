@@ -1,0 +1,20 @@
+---
+pagination:
+  data: renamedBrands
+  size: 1
+  alias: oldSlug
+permalink: "/brands/{{ oldSlug }}/"
+eleventyExcludeFromCollections: true
+---
+{%- set newUrl = "/brands/" + renamedBrands[oldSlug] + "/" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://americanwatchmakingdirectory.org{{ newUrl }}">
+<meta http-equiv="refresh" content="0; url={{ newUrl }}">
+</head>
+<body><p>This listing has moved to <a href="{{ newUrl }}">{{ newUrl }}</a>.</p></body>
+</html>

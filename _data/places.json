@@ -4,6 +4,11 @@
     "lng": -111.7633,
     "approximate": true
   },
+  "|CA|US": {
+    "lat": 36.7015,
+    "lng": -118.756,
+    "approximate": true
+  },
   "|FL|US": {
     "lat": 27.7568,
     "lng": -81.464,
