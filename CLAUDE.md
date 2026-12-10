@@ -34,4 +34,5 @@ americanwatchmakingdirectory.org: a free, volunteer-run directory of watchmaking
 - **Read it before starting a task.** It records what the user has decided, the options considered and why. Don't reopen a settled decision without a reason.
 - **Add an entry** when the user makes a decision (`kind: decision`, `status: decided`), when a question is left open for them (`status: pending`), and for each notable change to the site or listings (`kind: update`). When a decision changes, set the old one to `status: replaced` and add a new entry.
 - Write for the public: plain words, neutral and factual. Don't name a specific business in a negative light or reveal private correspondence. A decision prompted by one business can be written as a general rule.
+- An entry may say which brands wrote in to confirm their details, and nothing more about what they wrote: no requests, reasons, descriptions, photos or replies.
 - Front matter: `title`, `date`, `kind` (update | decision), `status` for decisions (decided | pending | replaced), and a one-sentence `summary`. Body for decisions: **Decision.** (or **Question.**), **Options considered.**, **Why.** (or **What matters.**).
