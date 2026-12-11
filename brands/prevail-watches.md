@@ -4,7 +4,7 @@ city: ""
 state: "FL"
 country: "US"
 website: "https://prevailwatches.com/"
-instagram: "https://www.instagram.com/prevail.watches/"
+instagram: 
 email: ""
 contact_name: ""
 contact_title: ""
@@ -18,7 +18,7 @@ movements: ["quartz"]
 price_range: ""
 sources: ["https://prevailwatches.com/pages/about-us", "https://windupwatchfair.com/brands"]
 instagram_posts: []
-last_updated: "2026-12-08"
+last_updated: "2026-12-11"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---
