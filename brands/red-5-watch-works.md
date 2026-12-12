@@ -11,7 +11,7 @@ contact_title: "Founder"
 founded: 
 revived: 
 products: ["Watches"]
-logo: 
+logo: "red-5-watch-works.png"
 status: "active"
 made_in_america: ""
 movements: ["mechanical"]
