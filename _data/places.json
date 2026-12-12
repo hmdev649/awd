@@ -49,6 +49,11 @@
     "lng": -111.7144,
     "approximate": true
   },
+  "|VA|US": {
+    "lat": 37.1232,
+    "lng": -78.4928,
+    "approximate": true
+  },
   "Ajax|ON|CA": {
     "lat": 43.8505,
     "lng": -79.0209,
