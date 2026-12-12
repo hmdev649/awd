@@ -204,6 +204,11 @@
     "lng": -84.5127,
     "approximate": false
   },
+  "Cleveland|OH|US": {
+    "lat": 41.4997,
+    "lng": -81.6937,
+    "approximate": false
+  },
   "Coeur d'Alene|ID|US": {
     "lat": 47.6743,
     "lng": -116.7812,
