@@ -939,6 +939,11 @@
     "lng": -123.114,
     "approximate": false
   },
+  "Vancouver|WA|US": {
+    "lat": 45.6307,
+    "lng": -122.6745,
+    "approximate": false
+  },
   "Vaughan|ON|CA": {
     "lat": 43.7942,
     "lng": -79.5268,
