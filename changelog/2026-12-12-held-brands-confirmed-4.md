@@ -1,7 +1,7 @@
 ---
-title: "Octanis confirmed and back on the site"
+title: "Octanis and Sangamon Watches confirmed and back on the site"
 date: 2026-12-12
 kind: update
-summary: "Octanis confirmed its details and is listed again."
+summary: "Octanis and Sangamon Watches confirmed their details and are listed again."
 ---
-[Octanis](/brands/octanis/) confirmed its details directly with us. It was among the listings held off the site since November 30 until each business confirms, and it now carries the "Details confirmed by the brand" mark.
+[Octanis](/brands/octanis/) and [Sangamon Watches](/brands/sangamon-watches/) confirmed their details directly with us. They were among the listings held off the site since November 30 until each business confirms, and they now carry the "Details confirmed by the brand" mark.
