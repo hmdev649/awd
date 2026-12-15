@@ -73,6 +73,7 @@ Reuse these; don't restyle them per page.
 - **Photo gallery** (`.gallery`, brand pages): up to three photos in one row, 4:3, `--radius` corners, with an optional caption and credit.
 - **Quote** (`.notfound-quote`, 404 page): a line above, the quote in `--text-md` italic ink, and the source underneath in `--text-xs` `--muted`. Use public-domain quotes only.
 - **Expandable rows** (`.faq`): a line above each row, a "+" or "−" on the right, and an "Expand all" button above the list.
+- **Changelog type filter** (`.log-filter`): a row of `.fchip` pills above the changelog, "All" first. More than one type can be picked at once; picking none (or every type) shows all. The row wraps onto a second line on phones instead of scrolling. Headings with no matching entries hide, and the choice is kept in the URL as `?type=`.
 
 ## Layout and phones
 

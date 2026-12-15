@@ -27,18 +27,20 @@
     // "Expand all" / "Collapse all" for pages of open-and-close rows (FAQs, changelog)
     const btn = document.querySelector('[data-expand-all]');
     if (btn) {
-        const rows = [...document.querySelectorAll('.prose details')];
-        const allOpen = () => rows.every((d) => d.open);
+        const all = [...document.querySelectorAll('.prose details')];
+        const rows = () => all.filter((d) => !d.hidden);
+        const allOpen = () => rows().every((d) => d.open);
         const sync = () => {
             btn.textContent = allOpen() ? 'Collapse all' : 'Expand all';
             btn.setAttribute('aria-expanded', String(allOpen()));
         };
         btn.addEventListener('click', () => {
             const open = !allOpen();
-            rows.forEach((d) => { d.open = open; });
+            rows().forEach((d) => { d.open = open; });
             sync();
         });
-        rows.forEach((d) => d.addEventListener('toggle', sync));
+        all.forEach((d) => d.addEventListener('toggle', sync));
+        document.addEventListener('log-filter', sync);
         btn.hidden = false;
         sync();
     }

@@ -9,7 +9,7 @@ intro: 'What has changed on the site, how we decided what the directory covers, 
 {% extends "prose.njk" %}
 
 {%- macro entry(e) %}
-                <details class="faq log-entry" id="{{ e.page.fileSlug | replace(r/^\d{4}-\d{2}-\d{2}-/, '') }}">
+                <details class="faq log-entry" id="{{ e.page.fileSlug | replace(r/^\d{4}-\d{2}-\d{2}-/, '') }}" data-type="{{ e | logType }}">
                     <summary>
                         <h3>{{ e.data.title }}</h3>
                         <span class="log-meta">
@@ -26,9 +26,19 @@ intro: 'What has changed on the site, how we decided what the directory covers, 
 {%- endmacro %}
 
 {% block content %}
+                {%- set counts = collections.changelog | logTypeCounts %}
+                <div class="chip-row log-filter" role="group" aria-label="Show entry types">
+                    <button type="button" class="fchip" data-type="" aria-pressed="true">All <span class="n">{{ collections.changelog.length }}</span></button>
+                    {%- for t in [["update", "Updates"], ["decision", "Decisions"], ["pending", "Open questions"], ["replaced", "Replaced"]] %}
+                    {%- if counts[t[0]] %}
+                    <button type="button" class="fchip" data-type="{{ t[0] }}" aria-pressed="false">{{ t[1] }} <span class="n">{{ counts[t[0]] }}</span></button>
+                    {%- endif %}
+                    {%- endfor %}
+                </div>
                 {% include "expand-all.njk" %}
+                <p class="log-none" hidden>No entries of the chosen types.</p>
                 <h2 id="open-questions">Open questions</h2>
-                <p>Decisions we haven't made yet.</p>
+                <p class="log-section-intro">Decisions we haven't made yet.</p>
                 {%- for e in collections.changelog %}{% if e.data.status == "pending" %}{{ entry(e) }}{% endif %}{% endfor %}
                 {%- set ns = { month: "" } %}
                 {%- for e in collections.changelog %}
@@ -42,3 +52,5 @@ intro: 'What has changed on the site, how we decided what the directory covers, 
                 {%- endif %}
                 {%- endfor %}
 {% endblock %}
+
+{% block scripts %}<script src="/js/toc.js"></script><script src="/js/changelog.js"></script>{% endblock %}

@@ -93,6 +93,11 @@ export default function (eleventyConfig) {
     return new Date(y, m - 1, d).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
   });
   // Date objects (e.g. page.date) -> "2026-11-14" / "November 2026", in UTC as Eleventy reads them
+  // Changelog filter type: open questions and replaced decisions are their own
+  // types; everything else is its kind (update or decision).
+  const logType = (e) => (["pending", "replaced"].includes(e.data.status) ? e.data.status : e.data.kind);
+  eleventyConfig.addFilter("logType", logType);
+  eleventyConfig.addFilter("logTypeCounts", (entries) => entries.reduce((c, e) => ((c[logType(e)] = (c[logType(e)] || 0) + 1), c), {}));
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("monthYear", (d) => new Date(d).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }));
   eleventyConfig.addFilter("plainText", (html) => String(html || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());

@@ -592,6 +592,9 @@ a:hover { text-decoration-thickness: 2px; }
 .prose dl.claims dt:first-child { margin-top: 0; }
 .prose dl.claims dd { margin: 0; padding-left: 14px; border-left: 3px solid var(--ink); color: var(--ink); }
 .log-entry { scroll-margin-top: 20px; }
+.log-filter { flex-wrap: wrap; overflow: visible; margin-bottom: 4px; }
+.log-entry[hidden], .prose h2[hidden] { display: none; }
+.log-none { color: var(--muted); }
 .log-entry:has(+ h2), .log-entry:last-child { border-bottom: 1px solid var(--line); }
 .faq.log-entry summary { font-weight: 400; display: flex; flex-direction: column; gap: 6px; }
 .faq.log-entry summary::after { top: 14px; transform: none; }
