@@ -12,6 +12,9 @@ founded: 2019
 revived: 
 products: ["Watches"]
 logo: 
+photos:
+  - { src: "images/brands/mason-watch-collection/mas069-automatic.jpg", alt: "A Mason MAS069 automatic watch with a black dial, gold Roman numerals, an open balance wheel at six o'clock and a black steel bracelet", caption: "MAS069 Automatic", credit: "Mason Watch Collection" }
+  - { src: "images/brands/mason-watch-collection/mas102.jpg", alt: "A Mason MAS102 chronograph with a blue dial, blue and gold bezel and two-tone bracelet", caption: "MAS102", credit: "Mason Watch Collection" }
 status: "active"
 verified: "2026-12-29"
 made_in_america: ""
