@@ -144,6 +144,11 @@
     "lng": -78.8781,
     "approximate": false
   },
+  "Caledonia|MI|US": {
+    "lat": 42.7891,
+    "lng": -85.5163,
+    "approximate": false
+  },
   "Calgary|AB|CA": {
     "lat": 51.0456,
     "lng": -114.0575,
