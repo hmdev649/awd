@@ -16,9 +16,10 @@ status: "active"
 made_in_america: ""
 movements: []
 price_range: ""
-sources: ["https://www.guardedgoods.com/", "https://drop.com/buy/guarded-goods-shell-cordovan-watch-strap"]
+sources: ["https://www.guardedgoods.com/"]
 instagram_posts: []
-last_updated: "2026-11-14"
+last_updated: "2026-12-29"
+checked: "2026-12-29"
 added: "2026-11-14"
 ---
 Guarded Goods is a one-person leather shop in Savage, Minnesota, started in 2013. It is best known for boot laces, kilties and belts, and also makes Horween leather watch straps by hand.
