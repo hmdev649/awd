@@ -13,6 +13,10 @@ founded: 2007
 revived: 
 products: ["Watches"]
 logo: "abingdon.png"
+photos:
+  - { src: "images/brands/abingdon-co/elise-north-star.jpg", alt: "An Abingdon Elise watch with a blue mother-of-pearl dial, white inner ring and steel bracelet, on marble", caption: "Elise North Star", credit: "Zach Pina, for Abingdon Co." }
+  - { src: "images/brands/abingdon-co/amelia-runway-black.jpg", alt: "An Abingdon Amelia watch with a black dial and black leather strap, on a wrist beside a denim sleeve", caption: "Amelia Runway Black", credit: "Kat Shoulders, for Abingdon Co." }
+  - { src: "images/brands/abingdon-co/jackie-seaplane-green.jpg", alt: "An Abingdon Jackie chronograph with a green mother-of-pearl dial and a stone-set bezel, on a wrist", caption: "Jackie Seaplane Green", credit: "Abingdon Co." }
 status: "active"
 verified: "2026-12-29"
 made_in_america: ""
@@ -20,7 +24,7 @@ movements: ["mechanical", "quartz"]
 price_range: ""
 sources: ["https://abingdonco.com/pages/about-us"]
 instagram_posts: []
-last_updated: "2026-12-29"
+last_updated: "2027-01-01"
 checked: "2026-12-29"
 added: "2025-09-29"
 ---

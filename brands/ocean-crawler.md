@@ -13,12 +13,13 @@ revived:
 products: ["Watches", "Straps"]
 logo: "ocean-crawler.png"
 status: "active"
+verified: "2026-12-30"
 made_in_america: ""
 movements: ["mechanical"]
 price_range: ""
 sources: ["https://www.oceancrawler.com/pages/the-brand", "https://windupwatchfair.com/brands"]
 instagram_posts: []
-last_updated: "2026-12-08"
+last_updated: "2027-01-01"
 checked: "2026-11-16"
 added: "2026-11-16"
 ---

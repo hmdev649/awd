@@ -1,4 +1,9 @@
 {
+  "Orange County|CA|US": {
+    "lat": 33.7175,
+    "lng": -117.8311,
+    "approximate": true
+  },
   "|AZ|US": {
     "lat": 34.3953,
     "lng": -111.7633,
